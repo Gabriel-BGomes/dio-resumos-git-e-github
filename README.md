@@ -12,8 +12,8 @@ Repositório para armazenar resumos sobre Git e GitHub do curso Versionamento de
 
 |Aula|Resumo|
 |------|--------|
-|Criando e Clonando Repositórios|[Resumos](https://web.dio.me/track/suzano-python-developer-2)|
-
+|Aula 01 - Criando e Clonando Repositórios|[Resumos](https://web.dio.me/track/suzano-python-developer-2)|
+|Aula 02 - Salvando Alterações no Repositório local|[Resumos](https://web.dio.me/track/suzano-python-developer-2)|
 ```
 git init
 ```
