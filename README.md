@@ -10,7 +10,7 @@ Repositório para armazenar resumos sobre Git e GitHub do curso Versionamento de
 
 ## 💻 Resumos das Aulas
 
-|Aula|Resumos|
+|Aula|Resumo|
 |------|--------|
 |Criando e Clonando Repositórios|[Resumos](https://web.dio.me/track/suzano-python-developer-2)|
 
